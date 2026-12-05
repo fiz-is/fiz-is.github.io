@@ -28,6 +28,10 @@
     .projects h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 650; }
     .projects p { margin: 0; }
     .projects p + p { margin-top: 6px; }
+    .featured h2 { font-size: 0.9rem; color: #666; }
+    .featured h3 { margin: 0 0 12px; font-size: 1.5rem; line-height: 1.3; letter-spacing: -0.025em; }
+    .featured p + p { margin-top: 12px; }
+    .utilities { margin-top: 24px; padding-top: 18px; }
     a { color: #202020; text-decoration-thickness: 1px; text-underline-offset: 4px; }
     a:hover { color: #555; }
     a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
@@ -43,12 +47,15 @@
       <a href="https://github.com/fiz-is">GitHub</a>
       <a href="https://www.linkedin.com/in/hafiz-dhanani/">LinkedIn</a>
     </nav>
-    <section class="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
-      <p><a href="https://canadastartupjobs.ca/">Canada Startup Jobs</a></p>
+    <section class="projects featured" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured project</h2>
+      <h3><a href="https://canadastartupjobs.ca/">Canada Startup Jobs</a></h3>
+      <p>Canada Startup Jobs (canadastartupjobs.ca) is a job board that lists startup and tech jobs in Canada. It sources listings directly from employers and checks them daily to confirm they are still open.</p>
+      <p>Browse startup and tech jobs by location, department, company and work arrangement, including remote jobs open to people based in Canada. Discover employers, view employer-disclosed salaries and apply directly on the employer's website. The job board is free to use.</p>
+    </section>
+    <section class="projects utilities" aria-labelledby="utilities-heading">
+      <h2 id="utilities-heading">Utilities</h2>
       <p><a href="https://www.claudeusage.dev/">Claude Usage</a></p>
-      <p><a href="https://www.titleless.fyi/">Titleless</a></p>
-      <p><a href="https://www.growthmarketingjobs.xyz/">Growth Marketing Jobs</a></p>
     </section>
   </main>
 </body>
